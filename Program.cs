@@ -9,6 +9,10 @@
         for (int i=0; i<n; i++)
         {
             if (k == 0 && cuv[i] != 'n') continue;
+            if (k>=1)
+            {
+                if (s[k - 1] == cuv[i]) continue;
+            }
             if (b[i]) continue;
             b[i] = true;
             s[k] = cuv[i];
